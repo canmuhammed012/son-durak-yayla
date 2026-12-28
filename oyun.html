@@ -6,8 +6,8 @@
 <meta name="claude:search" content="Tarayıcıda oynanan 3D dolmuş sürme oyunu. Oyuncu dedesinden kalan eski dolmuşla Karadeniz sahili ile yayla köyü arasında yolcu taşır, köy meydanında yürür, garajda dolmuşunu geliştirir, tarlasını eker. Telefonda dokunarak, bilgisayarda klavyeyle oynanır. Gerçekçi görünümlü minibüs simülasyonu.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#14120f">
-  <script type="module" crossorigin src="./assets/index-77v_80F-.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CV06uOrX.css">
+  <script type="module" crossorigin src="./assets/index-DMY8yodY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DJIAdGih.css">
 </head>
 <body data-mode="menu" data-yon="direksiyon">
 <canvas id="view" aria-label="Oyun görüntüsü"></canvas>
@@ -33,7 +33,7 @@
   <div class="ust"><button id="defterAc" aria-label="Kaptan defteri"><svg viewBox="0 0 24 24"><path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM5 18a2 2 0 0 1 2-2h12M9 8h6M9 11.500h4"/></svg></button><button id="haritaAc" aria-label="Harita"><svg viewBox="0 0 24 24"><path d="M3 6.500 9 4l6 2.500L21 4v13.500L15 20l-6-2.500L3 20zM9 4v13.500M15 6.500V20"/></svg></button><button id="radyo" aria-label="Radyo"><svg viewBox="0 0 24 24"><path d="M4 9h16v10H4zM7 9l9-5M13 12h4M13 15.500h4"/><circle cx="8" cy="14" r="2"/></svg></button><button id="kamera" aria-label="Kamerayı değiştir"><svg viewBox="0 0 24 24"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.500"/></svg></button><button id="dur" aria-label="Duraklat"><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button></div>
   <div id="kaset" hidden><p><span>Çalan</span><b id="calan"></b></p><div id="turler"></div><button id="sonraki">Sıradaki türkü</button></div>
 
-  <div class="pedal"><div id="vitesler"><button id="vek" tabindex="-1" aria-label="Vites küçült"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><button id="vart" tabindex="-1" aria-label="Vites büyüt"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div><button id="gaz" tabindex="-1" aria-label="Gaz"><svg viewBox="0 0 66 130"><path d="M14 8h38q7 0 7 8l-5 98q-1 8-8 8H20q-7 0-8-8L7 16q0-8 7-8z"/><path d="M18 26h30M18 42h30M19 58h28M20 74h26M21 90h24M22 106h22"/></svg><span>Gaz</span></button><button id="fren" tabindex="-1" aria-label="Fren"><svg viewBox="0 0 90 110"><rect x="8" y="26" width="74" height="54" rx="9"/><path d="M20 37v32M32 37v32M45 37v32M58 37v32M70 37v32"/></svg><span>Fren</span></button></div>
+  <div class="pedal"><div id="vitesler"><button id="vek" tabindex="-1" aria-label="Vites küçült"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><button id="vart" tabindex="-1" aria-label="Vites büyüt"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div><button id="aragaz" tabindex="-1" aria-label="Ara gaz">Ara gaz</button><button id="gaz" tabindex="-1" aria-label="Gaz"><svg viewBox="0 0 66 130"><path d="M14 8h38q7 0 7 8l-5 98q-1 8-8 8H20q-7 0-8-8L7 16q0-8 7-8z"/><path d="M18 26h30M18 42h30M19 58h28M20 74h26M21 90h24M22 106h22"/></svg><span>Gaz</span></button><button id="fren" tabindex="-1" aria-label="Fren"><svg viewBox="0 0 90 110"><rect x="8" y="26" width="74" height="54" rx="9"/><path d="M20 37v32M32 37v32M45 37v32M58 37v32M70 37v32"/></svg><span>Fren</span></button></div>
   <div class="yon"><div class="kol"><button id="incik" aria-label="Dolmuştan in"><svg viewBox="0 0 24 24"><path d="M11 3H4v18h7"/><path d="M11 3v18"/><circle cx="17" cy="5.500" r="1.900"/><path d="M17 9.500v5.500l-2 5.500M17 15l3 5M13.500 12l3.500-2.500 3.500 3"/></svg></button><button id="silecek" data-k="0" aria-label="Silecek"><svg viewBox="0 0 24 24"><path d="M3 15a13 13 0 0 1 18 0"/><path d="M12 19 17 8"/><circle cx="12" cy="19" r="1.500"/></svg><i></i><i></i></button><button id="selektor" tabindex="-1" aria-label="Selektör"><svg viewBox="0 0 24 24"><path d="M10 5c6 0 10 3 10 7s-4 7-10 7c1.500-4 1.500-10 0-14zM7 7 3 6M6.500 12H2M7 17l-4 1"/></svg></button><button id="korna" tabindex="-1" aria-label="Korna"><svg viewBox="0 0 24 24"><path d="M3 10v4h3l9 5V5l-9 5zM18 8.500q3 3.500 0 7"/></svg></button></div>
     <div class="oklar"><button id="sol" tabindex="-1" aria-label="Sola dön"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button><button id="sag" tabindex="-1" aria-label="Sağa dön"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button></div>
     <div id="tekerlek" role="img" aria-label="Direksiyon"><svg viewBox="0 0 160 160"><circle cx="80" cy="80" r="69" class="simit"/><path class="kolu" d="M21 71q59-22 118 0l-2 12q-32-4-41 10v53H64V93q-9-14-41-10z"/><circle cx="80" cy="83" r="17" class="gobek"/><path class="isaret" d="M72 11h16"/></svg></div></div>
@@ -51,12 +51,15 @@
   <div id="yardim" class="karar" hidden><p><span id="yardimne">Mazot bitti, yolda kaldın</span><small id="yardimtut"></small></p><div><button id="yardimet">Köyden yardım çağır</button></div></div>
   <div id="dkutu" class="karar" hidden><p id="dkne"></p><div><button id="dkbas"></button></div></div>
   <button id="eylem" hidden></button>
+  <div id="tdug" hidden><p><b id="thiz">0</b> km/sa <span id="tyukkutu" hidden>Yük <b id="tyuk"></b></span></p><div><button id="tis" hidden></button><button id="tkanca" class="ikinci" hidden></button><button id="tin" class="ikinci">Traktörden in</button></div></div>
 </div>
 
 <section id="atolye"><div class="panel"><header><h2>Dede garajı</h2><b><span id="akasa"></span> lira</b></header>
-  <div class="sekme" role="tablist"><button data-s="parca" role="tab">Parçalar</button><button data-s="boya" role="tab">Boya</button><button data-s="yazi" role="tab">Plaka ve yazı</button><button data-s="arac" role="tab">Araç</button></div>
+  <div class="sekme" role="tablist"><button data-s="parca" role="tab">Parçalar</button><button data-s="boya" role="tab">Boya</button><button data-s="yazi" role="tab">Plaka ve yazı</button><button data-s="ic" role="tab">İç süs</button><button data-s="dis" role="tab">Dış süs</button><button data-s="arac" role="tab">Araç</button><button data-s="buyut" role="tab">Garaj</button></div>
   <div id="parca"></div>
   <div id="arac"></div>
+  <div id="buyut"></div>
+  <div id="ic" class="suslu"></div><div id="dis" class="suslu"></div>
   <div id="boya"><div class="renk" data-r="ana"><span>Gövde</span></div><div class="renk" data-r="ust"><span>Üst</span></div><div class="renk" data-r="serit"><span>Kuşak</span></div><button id="boyat">Boyat <span>60 lira</span></button></div>
   <div id="yazi"><label>Plaka<input id="iplaka" maxlength="11" autocomplete="off" spellcheck="false"></label><label>Arka cam yazısı<input id="iyazi" maxlength="40" autocomplete="off" spellcheck="false"></label><div id="oneri"></div><button id="yazdir">Yazdır <span>25 lira</span></button></div>
   <p id="anot" role="status"></p><button id="acik">Garajdan çık</button></div></section>
@@ -85,13 +88,14 @@
   <h3>Bugünün işleri</h3><ul id="dfisler"></ul><p id="dfgun"></p>
   <h3>Karne</h3><dl id="dfkarne"></dl></div></section>
 <div id="kahvesor" class="karar" hidden><p>Yayla Kıraathanesi</p><div><button id="kcay">Çay iç</button><button id="ktavla">Dedeyle tavla oyna</button><button id="kvaz" class="ikinci">Vazgeç</button></div></div>
+<div id="traktorsor" class="karar" hidden><p id="tsne"></p><div><button id="tsal"></button><button id="tsrom" hidden></button><button id="tskapat" class="ikinci">Vazgeç</button></div></div>
 <section id="tavla"><div id="ttahta" aria-label="Tavla tahtası"></div><div class="tust"><p id="tne" role="status"></p><span id="tyol"></span></div><button id="tkalk">Masadan kalk</button><div class="talt"><button id="tgeri" class="ikinci" hidden>Geri al</button><button id="tzar" hidden>Zar at</button></div><div id="tson" class="karar" hidden><p id="tsonne"></p><div><button id="tyine">Bir daha oyna</button><button id="tkalk2" class="ikinci">Kalk</button></div></div></section>
 <section id="dugun" hidden role="dialog" aria-labelledby="dkim"><div><b id="dkim"></b><p id="dsoz"></p><dl><dt>Köylünün teklifi</dt><dd id="dfiyat"></dd><dt>Yol</dt><dd>İskeleden köye, gece geri</dd><dt>Yolcu</dt><dd>10 düğün misafiri</dd></dl><footer><button id="dkabul">Kabul et</button><button id="dret" class="ikinci">Reddet</button></footer></div></section>
 <section id="gelistirici" hidden><div><header><h2>Geliştirici</h2><button type="button" id="dKapat">Kapat</button></header>
   <fieldset><legend>Git</legend><button id="dYayla">Yayla köyüne git</button><button id="dSahil">Sahile git</button><button id="dGaleri">Oto galeriye git</button></fieldset>
   <fieldset><legend>Saat</legend><button id="dSabah">Sabah</button><button id="dOgle">Öğle</button><button id="dAksam">Akşam</button><button id="dGece">Gece</button></fieldset>
   <fieldset><legend>Sefer başlat</legend><button id="dAsagi">Yayladan sahile</button><button id="dYukari">Sahilden yaylaya</button></fieldset>
-  <fieldset><legend>Dene</legend><button id="dPara">100.000 lira ekle</button><button id="dDolu">Depoyu doldur</button><button id="dBos">Depoda 4 litre bırak</button><button id="dYagmur">Sağanak başlat</button><button id="dAcik">Havayı aç</button><button id="dTarla">Ürünü büyüt</button><button id="dDugun">Düğün teklifi gelsin</button><button id="dGun">Yeni güne geç</button><button id="dTavla">Tavla oyna</button></fieldset><p id="dNot" role="status"></p></div></section>
+  <fieldset><legend>Dene</legend><button id="dPara">100.000 lira ekle</button><button id="dDolu">Depoyu doldur</button><button id="dBos">Depoda 4 litre bırak</button><button id="dYagmur">Sağanak başlat</button><button id="dAcik">Havayı aç</button><button id="dTarla">Ürünü büyüt</button><button id="dDugun">Düğün teklifi gelsin</button><button id="dGun">Yeni güne geç</button><button id="dTavla">Tavla oyna</button><button id="dTraktor">Traktör ve römork ver</button></fieldset><p id="dNot" role="status"></p></div></section>
 <section id="ayarlar" hidden><form onsubmit="return false"><header><h2>Ayarlar</h2><button type="button" id="aKapat">Kapat</button></header>
   <fieldset><legend>Yön kontrolü</legend><label><input type="radio" name="yon" value="direksiyon"><span>Direksiyon</span></label><label><input type="radio" name="yon" value="tus"><span>Yön tuşları</span></label></fieldset>
   <label class="k">Direksiyon hassasiyeti<input type="range" id="aHassas" min=".5" max="1.6" step=".05"></label>
@@ -100,7 +104,7 @@
   <fieldset><legend>Vites</legend><label><input type="radio" name="vites" value="oto"><span>Otomatik</span></label><label><input type="radio" name="vites" value="manuel"><span>Manuel</span></label></fieldset>
   <fieldset><legend>Kare hızı</legend><label><input type="radio" name="hiz" value="60"><span>60, akıcı</span></label><label><input type="radio" name="hiz" value="30"><span>30, pil dostu</span></label></fieldset>
   <fieldset><legend>Görüntü</legend><label><input type="radio" name="kalite" value="oto"><span>Otomatik</span></label><label><input type="radio" name="kalite" value="az"><span>Akıcı</span></label><label><input type="radio" name="kalite" value="cok"><span>Ayrıntılı</span></label></fieldset>
-  <details><summary>Klavye</summary><p>Yolda: W S gaz ve fren, A D yön, Q E sağa sola bak, boşluk korna, F selektör, C kamera, M harita, R radyo, V silecek, X vites büyüt, Z vites küçült. Köyde: W A S D yürü, Shift koş, E seç. Esc duraklat. Durunca frene basılı tutmak geri vitestir.</p></details>
+  <details><summary>Klavye</summary><p>Yolda: W S gaz ve fren, A D yön, Q E sağa sola bak, boşluk korna, F selektör, C kamera, M harita, R radyo, V silecek, X vites büyüt, Z vites küçült, G ara gaz. Köyde: W A S D yürü, Shift koş, E seç. Esc duraklat. Durunca frene basılı tutmak geri vitestir.</p></details>
   <details><summary>Emeği geçenler</summary><p>Türküler bu oyun için bestelendi, kemençe, tulum, kaval ve bağlama hesaplanarak üretildi, bas örnekleri FluidR3 GM (Frank Wen, CC BY 3.0). Yüzey fotoğrafları Poly Haven (CC0), ağaçlar EZ-Tree (MIT), insan bedenleri MakeHuman (CC0). Konuşmalar Supertonic 3 ile üretilen yapay seslerdir. 3D motoru three.js (MIT).</p></details></form></section>
 
 <div id="yukleme"><h1>Son Durak <br>Yayla</h1><p id="yukyazi">Yol hazırlanıyor</p><div><i id="yuk"></i></div></div>
