@@ -6,8 +6,8 @@
 <meta name="claude:search" content="Tarayıcıda oynanan 3D dolmuş sürme oyunu. Oyuncu dedesinden kalan eski dolmuşla Karadeniz sahili ile yayla köyü arasında yolcu taşır, köy meydanında yürür, garajda dolmuşunu geliştirir, tarlasını eker. Telefonda dokunarak, bilgisayarda klavyeyle oynanır. Gerçekçi görünümlü minibüs simülasyonu.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#14120f">
-  <script type="module" crossorigin src="./assets/index-DMY8yodY.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DJIAdGih.css">
+  <script type="module" crossorigin src="./assets/index-B6PClLe5.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CFmmf0_4.css">
 </head>
 <body data-mode="menu" data-yon="direksiyon">
 <canvas id="view" aria-label="Oyun görüntüsü"></canvas>
@@ -54,22 +54,15 @@
   <div id="tdug" hidden><p><b id="thiz">0</b> km/sa <span id="tyukkutu" hidden>Yük <b id="tyuk"></b></span></p><div><button id="tis" hidden></button><button id="tkanca" class="ikinci" hidden></button><button id="tin" class="ikinci">Traktörden in</button></div></div>
 </div>
 
-<section id="atolye"><div class="panel"><header><h2>Dede garajı</h2><b><span id="akasa"></span> lira</b></header>
-  <div class="sekme" role="tablist"><button data-s="parca" role="tab">Parçalar</button><button data-s="boya" role="tab">Boya</button><button data-s="yazi" role="tab">Plaka ve yazı</button><button data-s="ic" role="tab">İç süs</button><button data-s="dis" role="tab">Dış süs</button><button data-s="arac" role="tab">Araç</button><button data-s="buyut" role="tab">Garaj</button></div>
-  <div id="parca"></div>
-  <div id="arac"></div>
-  <div id="buyut"></div>
-  <div id="ic" class="suslu"></div><div id="dis" class="suslu"></div>
-  <div id="boya"><div class="renk" data-r="ana"><span>Gövde</span></div><div class="renk" data-r="ust"><span>Üst</span></div><div class="renk" data-r="serit"><span>Kuşak</span></div><button id="boyat">Boyat <span>60 lira</span></button></div>
-  <div id="yazi"><label>Plaka<input id="iplaka" maxlength="11" autocomplete="off" spellcheck="false"></label><label>Arka cam yazısı<input id="iyazi" maxlength="40" autocomplete="off" spellcheck="false"></label><div id="oneri"></div><button id="yazdir">Yazdır <span>25 lira</span></button></div>
-  <p id="anot" role="status"></p><button id="acik">Garajdan çık</button></div></section>
+<section id="tezgah"><div id="tzbak" aria-hidden="true"></div><div id="tznok"></div>
+  <header><div class="tzb"><h2 id="tzad"></h2><p id="tzalt"></p></div><div id="tzsek" role="tablist"></div><div class="tzp"><b id="tzpara"></b><span>lira</span></div></header>
+  <div id="tzolc" hidden></div>
+  <div class="tzust"><div class="tzy"><h3><span id="tzbas"></span><b id="tzsec"></b></h3><p id="tzne"></p><p id="tznot" role="status"></p></div><div id="tzyaz" hidden><label>Plaka<input id="tzplaka" maxlength="11" autocomplete="off" spellcheck="false"></label><label>Arka cam yazısı<input id="tzyazi" maxlength="40" autocomplete="off" spellcheck="false"></label></div><div class="tzd"><button id="tzcik">Çık</button><button id="tzal"></button></div></div>
+  <div class="tzser"><button id="tzsol" tabindex="-1" aria-label="Önceki"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button><div id="tzkart"></div><button id="tzsag" tabindex="-1" aria-label="Sonraki"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button></div>
+  <div id="tzbol"></div>
+</section>
 
 <section id="ev"><div class="evust"><button id="yenile">Evi yenile</button><button id="anilar">Eski fotoğraflar</button><button id="evcik">Dışarı çık</button></div><button id="eveylem" hidden></button></section>
-<section id="yapi"><div class="panel"><header><h2>Evi yenile</h2><b><span id="ykasa"></span> lira</b></header>
-  <div class="sekme" role="tablist"><button data-y="dis" role="tab">Dış cephe</button><button data-y="oda" role="tab">Oda</button><button data-y="esya" role="tab">Eşya</button></div>
-  <p id="ykonfor"></p><div id="yliste" class="liste2"></div><div id="yrenk"></div><p id="yne"></p><p id="ynot" role="status"></p><button id="yal" hidden></button><button id="ycik">Eve dön</button></div></section>
-<section id="giyim"><div class="panel"><header><h2 id="gad"></h2><b><span id="gkasa"></span> lira</b></header>
-  <div class="sekme" id="gsekme" role="tablist"></div><div id="gliste"></div><p id="gnot" role="status"></p><button id="gal" hidden></button><button id="gcik">Dükkândan çık</button></div></section>
 <section id="galeri"><div id="gbak" aria-hidden="true"></div><div class="panel"><header><h2>Kıyı Oto</h2><b><span id="gokasa"></span> lira</b></header>
   <div class="gsec"><button id="ggeri" aria-label="Önceki araç"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button><div><h3 id="goad"></h3><span id="gosira"></span></div><button id="gileri" aria-label="Sonraki araç"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button></div>
   <div class="gdug"><p class="gfiyat" id="gofiyat"></p><button id="gsatin"></button><button id="gic" class="ikinci"></button></div><p id="gonot" role="status"></p>
