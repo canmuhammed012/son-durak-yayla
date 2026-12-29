@@ -6,16 +6,16 @@
 <meta name="claude:search" content="Tarayıcıda oynanan 3D dolmuş sürme oyunu. Oyuncu dedesinden kalan eski dolmuşla Karadeniz sahili ile yayla köyü arasında yolcu taşır, köy meydanında yürür, garajda dolmuşunu geliştirir, tarlasını eker. Telefonda dokunarak, bilgisayarda klavyeyle oynanır. Gerçekçi görünümlü minibüs simülasyonu.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#14120f">
-  <script type="module" crossorigin src="./assets/index-BzKikhku.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-3L1BnXA4.css">
+  <script type="module" crossorigin src="./assets/index-C34D01ad.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D1sC4rtF.css">
 </head>
 <body data-mode="menu" data-yon="direksiyon">
 <canvas id="view" aria-label="Oyun görüntüsü"></canvas>
 
 <main class="ana">
   <h1>Son Durak <br>Yayla</h1>
-  <p class="guz">Sahil <i></i> Dereköy <i></i> Yayla</p>
-  <nav><button id="basla">Hikâyeye başla</button><button id="mHikaye" hidden>Hikâyeyi izle</button><button id="mAyar">Ayarlar</button><button id="mDev">Geliştirici</button><button id="mSifir" hidden>Oyunu yeniden başlat</button></nav>
+  <p class="guz" id="guz">Sahil <i></i> Dereköy <i></i> Yayla</p>
+  <nav><button id="basla">Hikâyeye başla</button><button id="mHikaye" hidden>Hikâyeyi izle</button><button id="mHat" hidden>Hat</button><button id="mAyar">Ayarlar</button><button id="mDev">Geliştirici</button><button id="mSifir" hidden>Oyunu yeniden başlat</button></nav>
   <dl class="defter"><div><dt>Kasa</dt><dd><b id="mkasa">0</b> lira</dd></div><div><dt>Saygınlık</dt><dd id="msaygi">0</dd></div><div><dt>Sefer</dt><dd id="msefer">0</dd></div></dl>
 </main>
 
@@ -81,15 +81,17 @@
   <p id="dfolay"></p>
   <h3>Bugünün işleri</h3><ul id="dfisler"></ul><p id="dfgun"></p>
   <h3>Karne</h3><dl id="dfkarne"></dl></div></section>
-<div id="kahvesor" class="karar" hidden><p>Yayla Kıraathanesi</p><div><button id="kcay">Çay iç</button><button id="ktavla">Dedeyle tavla oyna</button><button id="kvaz" class="ikinci">Vazgeç</button></div></div>
+<div id="kahvesor" class="karar" hidden><p>Yayla Kıraathanesi</p><div><button id="kcay">Çay iç</button><button id="ktavla">Dedeyle tavla oyna</button><button id="kokey">Dört kişi okey oyna</button><button id="kvaz" class="ikinci">Vazgeç</button></div></div>
 <div id="traktorsor" class="karar" hidden><p id="tsne"></p><div><button id="tsal"></button><button id="tsrom" hidden></button><button id="tskapat" class="ikinci">Vazgeç</button></div></div>
 <section id="tavla"><div id="ttahta" aria-label="Tavla tahtası"></div><div class="tust"><p id="tne" role="status"></p><span id="tyol"></span></div><button id="tkalk">Masadan kalk</button><div class="talt"><button id="tgeri" class="ikinci" hidden>Geri al</button><button id="tzar" hidden>Zar at</button></div><div id="tson" class="karar" hidden><p id="tsonne"></p><div><button id="tyine">Bir daha oyna</button><button id="tkalk2" class="ikinci">Kalk</button></div></div></section>
+<section id="okey"><div id="okeyalan" aria-label="Okey masası"></div><div class="tust"><p id="okne" role="status"></p><span id="okpuan"></span><small id="odeste"></small></div><button id="okalk" class="kalk">Masadan kalk</button><div class="odiz"><button id="oseri">Seri diz</button><button id="ocift">Çift diz</button></div><div class="talt oalt"><button id="ogos" class="ikinci" hidden>Göstergeyi göster</button><button id="oyan" class="ikinci" hidden>Yandan al</button><button id="ocek" hidden>Ortadan çek</button><button id="oat" hidden>Taşı at</button><button id="obitir" hidden>Eli bitir</button></div><div id="oson" class="karar" hidden><p id="osonne"></p><div><button id="oyine">Yeni el</button><button id="okalk2" class="ikinci">Kalk</button></div></div></section>
 <section id="dugun" hidden role="dialog" aria-labelledby="dkim"><div><b id="dkim"></b><p id="dsoz"></p><dl><dt>Köylünün teklifi</dt><dd id="dfiyat"></dd><dt>Yol</dt><dd>İskeleden köye, gece geri</dd><dt>Yolcu</dt><dd>10 düğün misafiri</dd></dl><footer><button id="dkabul">Kabul et</button><button id="dret" class="ikinci">Reddet</button></footer></div></section>
 <section id="gelistirici" hidden><div><header><h2>Geliştirici</h2><button type="button" id="dKapat">Kapat</button></header>
   <fieldset><legend>Git</legend><button id="dYayla">Yayla köyüne git</button><button id="dSahil">Sahile git</button><button id="dGaleri">Oto galeriye git</button></fieldset>
   <fieldset><legend>Saat</legend><button id="dSabah">Sabah</button><button id="dOgle">Öğle</button><button id="dAksam">Akşam</button><button id="dGece">Gece</button></fieldset>
   <fieldset><legend>Sefer başlat</legend><button id="dAsagi">Yayladan sahile</button><button id="dYukari">Sahilden yaylaya</button></fieldset>
   <fieldset><legend>Dene</legend><button id="dPara">100.000 lira ekle</button><button id="dDolu">Depoyu doldur</button><button id="dBos">Depoda 4 litre bırak</button><button id="dYagmur">Sağanak başlat</button><button id="dAcik">Havayı aç</button><button id="dTarla">Ürünü büyüt</button><button id="dDugun">Düğün teklifi gelsin</button><button id="dGun">Yeni güne geç</button><button id="dTavla">Tavla oyna</button><button id="dTraktor">Traktör ve römork ver</button></fieldset><p id="dNot" role="status"></p></div></section>
+<section id="hatlar" hidden><div><header><h2>Hatlar</h2><button type="button" id="hKapat">Kapat</button></header><div id="hatListe"></div><p id="hatNot" role="status"></p></div></section>
 <section id="ayarlar" hidden><form onsubmit="return false"><header><h2>Ayarlar</h2><button type="button" id="aKapat">Kapat</button></header>
   <fieldset><legend>Yön kontrolü</legend><label><input type="radio" name="yon" value="direksiyon"><span>Direksiyon</span></label><label><input type="radio" name="yon" value="tus"><span>Yön tuşları</span></label></fieldset>
   <label class="k">Direksiyon hassasiyeti<input type="range" id="aHassas" min=".5" max="1.6" step=".05"></label>
